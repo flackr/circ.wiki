@@ -27,31 +27,32 @@ The script and IRC client communicate using window.postMessage(). The contents o
 
 ### Commands
 
-Send a command
+**Send a command**
 ```javascript
 send(opt_context, type, name, args...)
 ```
 
-Register to receive a notification on a certain event 
+**Register to receive a notification on a certain event **
 ```javascript
 send('hook_server', 'joined')
 ```
 
-Send a command as if the user typed it
+**Send a command as if the user typed it**
 ````javascript
 send(context, 'command', 'say', 'hello world!')
 ```
 This is treated as if the user typed "/say hello world!"
 
-Stop an event from being received by the client
+**Stop an event from being received by the client**
 ```javascript
 propagate(receivedEvent, 'none')
 ```
-Allow an Event to be received by the client.
+
+**Allow an Event to be received by the client**
 ```javascript
 propagate(receivedEvent, 'all')
 ```
-**Note:** propagate should be called every time an event is received
+Note: propagate should be called every time an event is received
 
 ### Events
 To listen to events, define an onMessage function
