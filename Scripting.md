@@ -23,7 +23,7 @@ This prevents the script from accessing the IRC window object and chrome.* APIs.
 ### Running
 The script and IRC client communicate using window.postMessage(). The contents of the passed messages are described below.
 
-## Chrome IRC Scripting API
+## API
 
 ### Events
 To listen to events, define an onMessage function
@@ -46,16 +46,21 @@ There are four types of events
 * **ui** - anything that relates to the user interface (e.g. a notification was clicked on)
 
 ### Commands
-To send a command, use the send() function.
+Send a command
 ```javascript
 send(opt_context, type, name, args...)
 ```
 
-Events are listened to by sending a hook event.
-`send('hook_server', 'joined')` registers the script to receive a server joined event every time the user joined a server.
+Register to receive a notification on a certain event 
+```javascript
+send('hook_server', 'joined')
+```
 
-Events can be sent back to the IRC client as if the user typed them or the server sent them.
-`send(context, 'command', 'say', 'hello world!')` is treated as if the user typed "/say hello world!"
+Send a command as if the user typed it
+````javascript
+send(context, 'command', 'say', 'hello world!')
+```
+This is treated as if the user typed "/say hello world!"
 
 Events can also be interrupted so that the client never receives them.
 propagate(receivedEvent, ‘none’) stops the event from being forwarded to the client
