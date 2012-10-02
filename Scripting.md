@@ -25,6 +25,34 @@ The script and IRC client communicate using window.postMessage(). The contents o
 
 ## API
 
+### Commands
+
+Send a command
+```javascript
+send(opt_context, type, name, args...)
+```
+
+Register to receive a notification on a certain event 
+```javascript
+send('hook_server', 'joined')
+```
+
+Send a command as if the user typed it
+````javascript
+send(context, 'command', 'say', 'hello world!')
+```
+This is treated as if the user typed "/say hello world!"
+
+Stop an event from being received by the client
+```javascript
+propagate(receivedEvent, 'none')
+```
+Allow an Event to be received by the client.
+```javascript
+propagate(receivedEvent, 'all')
+```
+**Note:** propagate should be called every time an event is received
+
 ### Events
 To listen to events, define an onMessage function
 ```javascript
@@ -44,25 +72,3 @@ There are four types of events
 * **server** - server related activity (e.g. we got kicked from a room)
 * **message** - anything that gets printed on the screen (e.g. the MOTD)
 * **ui** - anything that relates to the user interface (e.g. a notification was clicked on)
-
-### Commands
-Send a command
-```javascript
-send(opt_context, type, name, args...)
-```
-
-Register to receive a notification on a certain event 
-```javascript
-send('hook_server', 'joined')
-```
-
-Send a command as if the user typed it
-````javascript
-send(context, 'command', 'say', 'hello world!')
-```
-This is treated as if the user typed "/say hello world!"
-
-Events can also be interrupted so that the client never receives them.
-propagate(receivedEvent, ‘none’) stops the event from being forwarded to the client
-alternatively, sending propagate(receivedEvent, ‘all’) forwards the event to the client
-Note: propagate should be called every time an event is received
