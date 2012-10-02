@@ -1,3 +1,3 @@
 # Scripting
 
-See the [scripting] documentation.
+See the [[scripting]] documentation.
