@@ -1,7 +1,5 @@
 Welcome to the CIRC wiki!
 
-## Issues
-
 If you find a bug or have an idea for a new feature, add an issue [[here|https://github.com/noahsug/ircv/issues?state=open]]
 
 ## Scripting
