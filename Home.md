@@ -1,6 +1,6 @@
 Welcome to the CIRC wiki!
 
-If you find a bug or have an idea for a new feature, file an issue [[here|https://github.com/noahsug/ircv/issues?state=open]]
+If you find a bug or have an idea for a new feature, file an issue [[here|https://github.com/noahsug/ircv/issues?state=open]].
 
 ## Scripting
 Scripts are written in JavaScript and loaded from a file on the user's computer.
