@@ -31,3 +31,8 @@
   * enable / disable scripts
 
 ### Look and feel [Dec 7]
+ * Improve look and feel of app
+ * Get icons
+ * Get promo images for public app store
+
+### Upload to public app store [as soon as chrome.socket hits stable ]
