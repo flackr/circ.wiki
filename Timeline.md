@@ -30,4 +30,4 @@
 * retrieve chat history from server
 * sync client list over google account
 
-### Improve look and feel [Dec 7]
+### Look and feel [Dec 7]
