@@ -3,7 +3,7 @@
 * restore previous state (channels, nick, chat history(?)) on start-up
 * sync saved state across user’s Google account
 
-### Priority 2 features [week 9]
+### Priority 2 features [Oct 26]
 
 * Settings
   * Custom highlighting
@@ -11,7 +11,7 @@
   * auto-NickServ
   * Load plugin / theme
 
-### Scripting + themes [week 11]
+### Scripting + themes [Nov 9]
 
 * Enhance API
   * keyboard shortcuts
@@ -24,10 +24,10 @@
   * choose which scripts load on startup
   * enable / disable scripts
 
-### One Identity [week 13]
+### One Identity [Nov 23]
 
 * elect one client to act as server, other clients use that client's connection
 * retrieve chat history from server
 * sync client list over google account
 
-### Improve look and feel [week 15]
+### Improve look and feel [Dec 7]
