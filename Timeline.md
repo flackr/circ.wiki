@@ -35,4 +35,4 @@
  * Get icons
  * Get promo images for public app store
 
-### Upload to public app store [as soon as chrome.socket hits stable ]
+### Upload to app store [as soon as chrome.socket hits stable ]
