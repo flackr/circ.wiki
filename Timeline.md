@@ -11,7 +11,13 @@
   * auto-NickServ
   * Load plugin / theme
 
-### Scripting + themes [Nov 9]
+### One Identity [Nov 9]
+
+* elect one client to act as server, other clients use that client's connection
+* retrieve chat history from server
+* sync client list over google account
+
+### Scripting + themes [Nov 23]
 
 * Enhance API
   * keyboard shortcuts
@@ -23,11 +29,5 @@
 * Script management in options page
   * choose which scripts load on startup
   * enable / disable scripts
-
-### One Identity [Nov 23]
-
-* elect one client to act as server, other clients use that client's connection
-* retrieve chat history from server
-* sync client list over google account
 
 ### Look and feel [Dec 7]
