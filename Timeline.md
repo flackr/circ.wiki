@@ -32,7 +32,6 @@
 
 ### Look and feel [Dec 7]
  * Improve look and feel of app
- * Get icons
- * Get promo images for public app store
+ * Improve icon and web store promo image
 
-### Upload to app store [as soon as chrome.socket hits stable ]
+### Upload to app store [when chrome.socket hits stable]
