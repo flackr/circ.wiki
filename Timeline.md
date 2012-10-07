@@ -10,6 +10,8 @@
   * RSS feed injecting from logbot
   * auto-NickServ
   * Load plugin / theme
+* Various issue fixes
+  * See [[issues|https://github.com/noahsug/circ/issues?state=open]]
 
 ### One Identity [Nov 9]
 
@@ -35,3 +37,5 @@
  * Improve icon and web store promo image
 
 ### Upload to app store [when chrome.socket hits stable]
+
+### SSL [when supported by chrome.socket]
