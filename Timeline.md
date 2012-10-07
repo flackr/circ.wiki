@@ -8,29 +8,30 @@
 * Settings
   * Custom highlighting
   * RSS feed injecting from logbot
-  * auto-NickServ
+  * Auto-NickServ
   * Load plugin / theme
+* Hotkeys
 * Various issue fixes
   * See [[issues|https://github.com/noahsug/circ/issues?state=open]]
 
 ### One Identity [Nov 9]
 
-* elect one client to act as server, other clients use that client's connection
-* retrieve chat history from server
-* sync client list over google account
+* Elect one client to act as server, other clients use that client's connection
+* Retrieve chat history from server
+* Sync client list over google account
 
 ### Scripting + themes [Nov 23]
 
 * Enhance API
-  * keyboard shortcuts
-  * tab completion
-  * insert message at a given time
-  * modify UI
-  * access to sync.storage
+  * Keyboard shortcuts
+  * Tab completion
+  * Insert message at a given time
+  * Modify UI
+  * Access to sync.storage
 * Store scripts with sync.storage
 * Script management in options page
-  * choose which scripts load on startup
-  * enable / disable scripts
+  * Choose which scripts load on startup
+  * Enable / disable scripts
 
 ### Look and feel [Dec 7]
  * Improve look and feel of app
