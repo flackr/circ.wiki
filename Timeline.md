@@ -1,7 +1,8 @@
 ### Save + sync user state [Oct 12]
 
-* restore previous state (channels and nick) on start-up
-* sync saved state across user’s Google account
+* restore previous state (channels, nick, chat history) on start-up
+* sync nick and channel history across user’s Google account
+* store chat history to local storage
 
 ### Priority 2 features [Oct 26]
 
