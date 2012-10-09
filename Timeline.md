@@ -27,8 +27,8 @@
   * Tab completion
   * Insert message at a given time
   * Modify UI
-  * Access to sync.storage
-* Store scripts with sync.storage
+  * Access to storage.sync
+* Store scripts with storage.sync
 * Script management in options page
   * Choose which scripts load on startup
   * Enable / disable scripts
