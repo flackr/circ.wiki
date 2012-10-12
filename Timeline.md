@@ -2,7 +2,7 @@
 * restore previous state (channels, nick, chat history) on start-up
 * sync nick and channel history across user’s Google account
 
-### One Identity [Oct 19]
+### One identity [Oct 19]
 * Elect one client to act as server, other clients use that client's connection
 * Sync client list with storage.sync
 
