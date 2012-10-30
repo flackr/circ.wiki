@@ -1,5 +1,4 @@
 Welcome to the CIRC wiki!
-# CIRC
 
 CIRC is an IRC client in the form of a packaged Chrome app. That means it acts like a native application and has access to low level APIs such as chrome.socket. Here are some of the key features of CIRC:
 
