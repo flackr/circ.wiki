@@ -5,7 +5,7 @@ CIRC is an IRC client in the form of a packaged Chrome app. That means it acts l
 * Connect directly to any IRC server (no proxy server needed!)
 * Remember your nick and what channels you were last in on any device
 * Use the same IRC connection simultaneously on multiple devices (like Google talk)
-* [[Scripting|https://github.com/noahsug/circ/wiki/Scripting]] support
+* Scripting support
 * Desktop notifications
 
 ###Issues
