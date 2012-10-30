@@ -18,8 +18,6 @@ Development on CIRC has only just began!
 
 If you're interested in what features we have in store, check out our [[development timeline|timeline]].
 
-You can also check out the source code [[here|https://github.com/noahsug/circ]].
-
 ### Scripting
 Scripts are written in JavaScript and loaded from a file on the user's computer.
 
