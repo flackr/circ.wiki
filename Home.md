@@ -1,4 +1,13 @@
 Welcome to the CIRC wiki!
+# CIRC
+
+CIRC is an IRC client in the form of a packaged Chrome app. That means it acts like a native application and has access to low level APIs such as chrome.socket. Here are some of the key features of CIRC:
+
+* Connect directly to any IRC server (no proxy server needed!)
+* Remembers your nick and what channels you were last in on any device
+* Use the same IRC connection simultaneously on multiple devices (like Google talk)
+* [[Scripting|https://github.com/noahsug/circ/wiki/Scripting] support
+* Desktop notifications
 
 ###Issues
 
@@ -10,9 +19,16 @@ Development on CIRC has only just began!
 
 If you're interested in what features we have in store, check out our [[development timeline|timeline]].
 
+You can also check out the source code [[here|https://github.com/noahsug/circ]].
+
 ### Scripting
 Scripts are written in JavaScript and loaded from a file on the user's computer.
 
 To load a script use the `/load` command, which will open a file prompt.
 
 View the scripting docs [[here|scripting]].
+
+### One identity
+You can choose one of your devices to act as a server to which your other devices can connect. Connected devices use the IRC connection of the server device and activity is mirrored across each connected device. Whenever you install CIRC on a new device it will automatically connect to the server device. If the server is unreachable then the client use it's own connect as normal.
+
+To use the feature use the `/make-server` command on the device you wish to use as the server. That device will remain the server even after CIRC is closed. Use `/make-server` on a different device to change servers. The devices connect to each other using TCP sockets, so port forwarding may be required.
