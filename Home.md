@@ -30,4 +30,4 @@ View the scripting docs [[here|scripting]].
 ### One identity
 You can choose one of your devices to act as a server to which your other devices can connect. Connected devices use the IRC connection of the server device and activity is mirrored across each connected device. Whenever you install CIRC on a new device it will automatically connect to the server device. If the server is unreachable then the client use it's own connect as normal.
 
-To use the feature use the `/make-server` command on the device you wish to use as the server. That device will remain the server even after CIRC is closed. Use `/make-server` on a different device to change servers. The devices connect to each other using TCP sockets, so port forwarding may be required.
+To use the feature use the `/make-server` command on the device you wish to use as the server. That device will remain the server even after CIRC is closed. Use `/make-server` again on a different device to change servers. The devices connect to each other using TCP sockets, so port forwarding may be required.
