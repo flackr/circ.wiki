@@ -23,7 +23,7 @@ Scripts are written in JavaScript and loaded from a file on the user's computer.
 
 To load a script use the `/load` command, which will open a file prompt.
 
-View the scripting docs [[here|scripting]].
+View the [[scripting docs|scripting]].
 
 ### One identity
 You can choose one of your devices to act as a server to which your other devices can connect. Connected devices use the IRC connection of the server device and activity is mirrored across each connected device. Whenever you install CIRC on a new device it will automatically connect to the server device. If the server is unreachable then the client use it's own connect as normal.
