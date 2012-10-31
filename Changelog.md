@@ -1,0 +1,24 @@
+**One identity**  
+0.3.7 - fixed issue with 3+ devices using the same connection  
+0.3.6 - fixed issue where M23 devices couldn't connect to other devices  
+0.3.5 - support for 3+ devices sharing one IRC connection, fixed redundant storage.sync use   
+0.3.4 - fixed bug related to authentication phrase being cleared on reinstall  
+0.3.3 - handled socket errors on server / client devices  
+0.3.2 - share IRC connection between devices, don't collapse whitespace  
+0.3.1 - fixed UI bug in channel list  
+
+**Sync + UI**  
+0.3.0 - UI overhaul (implemented mocks from fravicf@gmail.com)  
+0.2.3 - fixed bug where ERRORMSG was being sent when other users used /me  
+0.2.2 - handle CTCP, remember previous channels / nicks across all devices using storage.sync  
+0.2.1 - message text is selectable  
+
+**Priority 1 features**  
+0.2.0 - private messages with /msg display in separate window  
+0.1.5 - UI improvements  
+0.1.4 - improved /help text, display version in title  
+0.1.3 - /mode, /msg, /away, /back, /help  
+0.1.2 - tab completion, /kick, /topic, up/down to cycle previous commands, channel activity  
+0.1.1 - /part, /quit, /do  
+0.1.0 - jasmine unit tests, improved UI, basic scripting, desktop notifications  
+0.0.0 - forked [[ircv|https://github.com/nornagon/ircv]]  
