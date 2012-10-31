@@ -14,9 +14,9 @@ If you find a bug or have an idea for a new feature, please [[file an issue|http
 
 ### Development
 
-Development on CIRC has only just began!
+Development on CIRC has only just began! Take a look at the [[changelog|changelog]] to see what we've been working on with each version.
 
-If you're interested in what features we have in store, check out our [[development timeline|timeline]].
+If you're interested in the exciting features we have in store, check out our [[development timeline|timeline]].
 
 ### Scripting
 Scripts are written in JavaScript and loaded from a file on the user's computer.
