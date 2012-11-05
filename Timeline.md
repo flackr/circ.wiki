@@ -21,7 +21,7 @@
 * Various issue fixes
   * See [[issues|https://github.com/noahsug/circ/issues?state=open]]
 
-### Scripting + themes [Dec 7]
+### Scripting + themes [Nov 30]
 * Enhance API
   * Keyboard shortcuts
   * Tab completion
