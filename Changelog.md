@@ -1,6 +1,6 @@
-0.4.2 - fixed a bug with tab moving the cursor, hot-fixed an issue causing reconnection to fail
-0.4.1 - fixed a bug with how the activity marker was being displayed
-0.4.0 - added activity-marker (the red line that shows what activity happened since you last checked)
+0.4.2 - fixed a bug with tab moving the cursor, hot-fixed an issue causing reconnection to fail  
+0.4.1 - fixed a bug with how the activity marker was being displayed  
+0.4.0 - added activity-marker (the red line that shows what activity happened since you last checked)  
 
 **One identity**  
 0.3.8 - sent chat history to connecting client device, fixed bug that broke scripting
