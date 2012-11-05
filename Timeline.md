@@ -6,7 +6,7 @@
 * Elect one client to act as server, other clients use that client's connection
 * Sync client list with storage.sync
 
-### Priority 2 features [Nov 9]
+### Priority 2 features [Nov 16]
 * Improve look and feel of app
 * Settings
   * Custom highlighting
@@ -17,12 +17,12 @@
 * Various issue fixes
   * See [[issues|https://github.com/noahsug/circ/issues?state=open]]
 
-### Infinite chat history [Nov 16]
+### Infinite chat history [Nov 23]
 * Store chat history to local storage
 * Retrieve chat history from a chat log
 * Retrieve chat history from server client
 
-### Scripting + themes [Nov 30]
+### Scripting + themes [Dec 7]
 * Enhance API
   * Keyboard shortcuts
   * Tab completion
