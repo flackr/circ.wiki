@@ -6,6 +6,10 @@
 * Elect one client to act as server, other clients use that client's connection
 * Sync client list with storage.sync
 
+### Transparency [Nov 9]
+* Prompt / notification drop-down
+* System messages
+
 ### Priority 2 features [Nov 16]
 * Improve look and feel of app
 * Settings
