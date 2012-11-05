@@ -4,7 +4,7 @@
 0.4.0 - added activity-marker (the red line that shows what activity happened since you last checked)  
 
 **One identity**  
-0.3.8 - sent chat history to connecting client device, fixed bug that broke scripting
+0.3.8 - sent chat history to connecting client device, fixed bug that broke scripting  
 0.3.7 - fixed issue with 3+ devices using the same connection  
 0.3.6 - fixed issue where M23 devices couldn't connect to other devices  
 0.3.5 - support for 3+ devices sharing one IRC connection, fixed redundant storage.sync use   
