@@ -21,11 +21,6 @@
 * Various issue fixes
   * See [[issues|https://github.com/noahsug/circ/issues?state=open]]
 
-### Infinite chat history [Nov 23]
-* Store chat history to local storage
-* Retrieve chat history from a chat log
-* Retrieve chat history from server client
-
 ### Scripting + themes [Dec 7]
 * Enhance API
   * Keyboard shortcuts
@@ -38,7 +33,15 @@
   * Choose which scripts load on startup
   * Enable / disable scripts
 
-### Upload to app store [when chrome.socket hits stable]
- * Improve icon and web store promo image
+
+### Infinite chat history [Dec 7]
+* Store chat history to local storage
+* Retrieve chat history from a chat log
+* Retrieve chat history from server client
+
+### Publicize 
+* Upload to public app store [when able]
+* Have Google resources for ChromeOS / IRC clients include CIRC
+* Improve icon and web store promo image
 
 ### SSL [when supported by chrome.socket]
