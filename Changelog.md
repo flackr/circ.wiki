@@ -1,4 +1,4 @@
-0.4.3 - fixed issues with activity marker, server reconnect failure, notifications and private channels
+0.4.3 - fixed issues with activity marker, server reconnect failure, notifications and private channels  
 0.4.2 - fixed a bug with tab moving the cursor, hot-fixed an issue causing reconnecting to fail  
 0.4.1 - fixed a bug with how the activity marker was being displayed  
 0.4.0 - added activity-marker (the red line that shows what activity happened since you last checked)  
