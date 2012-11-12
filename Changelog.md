@@ -1,3 +1,4 @@
+0.4.5 - now using 2-step server device authentication, optimized loading chat history  
 0.4.4 - new UI element: notice - informs uses on connection changes  
 0.4.3 - fixed issues with activity marker, server reconnect failure, notifications and private channels being disconnected  
 0.4.2 - fixed a bug with tab moving the cursor, hot-fixed an issue causing reconnecting to fail  
