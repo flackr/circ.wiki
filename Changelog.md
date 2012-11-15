@@ -1,3 +1,5 @@
+0.4.7 - new logo / title assets, fixed issue where topic and nick were susceptible to HTML injection  
+0.4.6 - released to Chrome Web Store, fixed notification focusing wrong window, packaged /dance script  
 0.4.5 - now using 2-step server device authentication, optimized loading chat history  
 0.4.4 - new UI element: notice - informs uses on connection changes  
 0.4.3 - fixed issues with activity marker, server reconnect failure, notifications and private channels being disconnected  
