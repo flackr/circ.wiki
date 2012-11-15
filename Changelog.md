@@ -1,3 +1,4 @@
+0.4.8 - using drawAttention(), clicking notification focuses window, fixed critical notification issue on mac  
 0.4.7 - new logo / title assets, fixed issue where topic and nick were susceptible to HTML injection  
 0.4.6 - released to Chrome Web Store, fixed notification focusing wrong window, packaged /dance script  
 0.4.5 - now using 2-step server device authentication, optimized loading chat history  
