@@ -1,3 +1,6 @@
+0.5.0 - implemented /autostart, which allows the app to run when chrome starts  
+
+**Chrome Web Store release**  
 0.4.91 - required min Chrome version of 24  
 0.4.8 - using drawAttention(), clicking a notification focuses app window, fixed critical notification issue  
 0.4.7 - new logo / title assets, fixed issue where topic and nick were susceptible to HTML injection  
