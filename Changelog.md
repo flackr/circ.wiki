@@ -1,3 +1,4 @@
+0.4.91 - required min Chrome version of 24
 0.4.8 - using drawAttention(), clicking a notification focuses app window, fixed critical notification issue on mac  
 0.4.7 - new logo / title assets, fixed issue where topic and nick were susceptible to HTML injection  
 0.4.6 - released to Chrome Web Store, fixed notification focusing wrong window, packaged /dance script  
