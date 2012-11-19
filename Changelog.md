@@ -1,3 +1,4 @@
+0.5.1 - fixed a critical issue in m23 where mentioned were being hidden  
 0.5.0 - implemented /autostart, which allows the app to run when chrome starts  
 
 **Chrome Web Store release**  
