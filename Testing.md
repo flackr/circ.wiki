@@ -15,3 +15,9 @@ describe "A notice", ->
     notice.close()
     expect(notice.isVisible()).toBe false
 ```
+
+Tests can be found in the [/test](https://github.com/noahsug/circ/tree/master/test) directory.
+
+###Running tests
+
+To run CIRC tests, run `make test` then navigate to _file:///path_to_circ/bin/test_runner.html_ in Chrome.
