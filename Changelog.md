@@ -1,3 +1,4 @@
+0.5.5 - /query, /mode, /kill, /version, trim chat history, handled all IRC error messages  
 0.5.4 - fixed critical issue where the window would repeatedly gain focus  
 0.5.3 - auto-updating, grouped multiple notifications, autocomplete commands and fixed other small issues   
 0.5.2 - added walkthrough for first time users + made /help more readable   
