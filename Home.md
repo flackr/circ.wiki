@@ -10,7 +10,7 @@ CIRC is an IRC client in the form of a packaged Chrome app. That means it acts l
 
 ###Issues
 
-If you find a bug or have an idea for a new feature, please [[file an issue|https://github.com/noahsug/circ/issues]].
+If you find a bug or have an idea for a new feature, please [[file an issue|https://github.com/flackr/circ/issues]].
 
 ### Development
 
