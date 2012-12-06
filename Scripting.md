@@ -36,8 +36,6 @@ The script and IRC client communicate using window.postMessage(). The contents o
 setName(name)
 ```
 
-### Commands
-
 ####Send a command####
 ```javascript
 send(opt_context, type, name, args...)
