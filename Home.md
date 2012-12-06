@@ -22,7 +22,7 @@ Development on CIRC has only just began! Take a look at the [[changelog|changelo
 
 If you're interested in the exciting features we have in store, check out our [[development timeline|timeline]].
 
-Interested in contributing to CIRC? Send over a pull request with your changes. You can also check out the [class diagram](https://docs.google.com/open?id=0B_QFpyJNzF5kb0hUTFhXSXdrVEE) to get an idea of how things work. Information on making and running tests live in our [[testing doc|testing]].
+Interested in contributing to CIRC? Send over a pull request with your changes. You can also check out the [class diagram](https://docs.google.com/open?id=0B_QFpyJNzF5kb0hUTFhXSXdrVEE) to get an idea of how things work. Information on the development cycle can be found here: [[development cycle|development]].
 
 ### Scripting
 Scripts are written in JavaScript and loaded from a file on the user's computer.
