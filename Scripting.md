@@ -31,6 +31,11 @@ The script and IRC client communicate using window.postMessage(). The contents o
 
 ## API
 
+####Set the script's name####
+```javascript
+setName(name)
+```
+
 ### Commands
 
 ####Send a command####
