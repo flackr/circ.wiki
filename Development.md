@@ -1,4 +1,4 @@
-CIRC is written in a language called CoffeeScript. CoffeeScript is the beautiful meeting of JavaScript's object model and Python-like syntax. The language compiles into vanilla JavaScript so it can be used in conjunction with JavaScript libraries like jQuery. You can learn more information here: http://coffeescript.org/.
+CIRC is written in a language called CoffeeScript. CoffeeScript is the beautiful meeting of JavaScript's object model and Python-like syntax. The language compiles into vanilla JavaScript so it can be used in conjunction with JavaScript libraries like jQuery. You can learn more here: http://coffeescript.org/.
 
 
 ### Building from source
