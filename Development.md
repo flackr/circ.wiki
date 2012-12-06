@@ -4,7 +4,7 @@ CIRC is written in a language called CoffeeScript. CoffeeScript is the beautiful
 1. Install CoffeeScript. Directions can be found here: http://coffeescript.org/.
 2. Clone the git repo.
 3. Run "make" in the root directory.
-4. Load the root directly as an unpacked Chrome extension (check the "developer mode" checkbox in chrome://extensions to see this option).
+4. Load the root directly as an unpacked Chrome extension (have to check the "developer mode" checkbox in [chrome://extensions](chrome://extensions)).
 
 ### Seeing your changes
 After you make a change, first run "make" to recompile the project, then reload the app. The easiest way to reload the app is to refresh the chrome://extensions page.
