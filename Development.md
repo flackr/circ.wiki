@@ -4,7 +4,7 @@ CIRC is written in a language called CoffeeScript. CoffeeScript is the beautiful
 ### Building from source
 
 1. Install CoffeeScript. Directions can be found at http://coffeescript.org/.
-2. Clone the git repo.
+2. Clone or fork the git repo.
 3. Run "make" in the root directory.
 4. Load the root directly as an unpacked Chrome extension (have to check the "developer mode" checkbox in chrome://extensions).
 
