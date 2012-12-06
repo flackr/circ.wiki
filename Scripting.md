@@ -1,7 +1,13 @@
+### Scripting commands
+`/install` installs a script from the local file system.  
+`/scripts` lists the names of all currently running scripts. The script name can be set with setName().  
+`/uninstall <name>` uninstalled the script with the given name.  
+
 ## Example
 The following script creates a custom “/dance” command that outputs “(>'-')> <('-'<) ^(' - ')^ <('-'<) (>'-')>” when typed.
 
 ```javascript
+setName('/dance');
 send('hook_command', 'dance');
 onMessage = function(e) {
  dance = "(>'-')> <('-'<) ^(' - ')^ <('-'<) (>'-')>";
@@ -14,7 +20,7 @@ onMessage = function(e) {
 
 ### Loading
 Scripts are loaded for the first time from the local file system using chrome.fileSystem.
-Once a script is loaded it is saved to a persistent local app storage and automatically loaded each time the program starts. Scripts can be managed through a script preferences window.
+Once a script is loaded it is saved to a persistent local storage and automatically loaded each time the program starts.
 
 ### Sandboxing
 The script source code is passed to a sandboxed iframe, which calls eval().
