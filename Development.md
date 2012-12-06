@@ -1,5 +1,7 @@
+CIRC is written in a language called CoffeeScript. CoffeeScript is the beautiful meeting of JavaScript's object model and Python's syntax. The language compiles into vanilla JavaScript and so it can be used in conjunction with JavaScript libraries like jQuery. You can learn more information here: http://coffeescript.org/.
+
 ### Building from source
-1. Install CoffeeScript. Directions can be found here: (http://coffeescript.org/).
+1. Install CoffeeScript. Directions can be found here: http://coffeescript.org/.
 2. Clone the git repo.
 3. Run "make" in the root directory.
 4. Load the root directly as an unpacked Chrome extension (check the "developer mode" checkbox in chrome://extensions to see this option).
