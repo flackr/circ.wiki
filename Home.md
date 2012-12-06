@@ -6,13 +6,17 @@ CIRC is an IRC client in the form of a packaged Chrome app. That means it acts l
 * Scripting support
 * Desktop notifications
 
+###Running CIRC
+
 **Get it on the Chrome Web Store [here](https://chrome.google.com/webstore/detail/circ/kgiicflppioaphimaahahimadngieohn/internal).**
+
+You can also compile and run it from source by following these directions found here: [[|building]]
 
 ###Issues
 
 If you find a bug or have an idea for a new feature, please [[file an issue|https://github.com/flackr/circ/issues]].
 
-### Development
+###Development
 
 Development on CIRC has only just began! Take a look at the [[changelog|changelog]] to see what we've been working on with each version.
 
