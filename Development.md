@@ -1,0 +1,32 @@
+### Building from source
+1. Install CoffeeScript. Directions can be found here: (http://coffeescript.org/).
+2. Clone the git repo.
+3. Run "make" in the root directory.
+4. Load the root directly as an unpacked Chrome extension (check the "developer mode" checkbox in chrome://extensions to see this option).
+
+### Seeing your changes
+After you make a change, first run "make" to recompile the project, then reload the app. The easiest way to reload the app is to refresh the chrome://extensions page.
+
+### Testing
+
+CIRC uses [jasmine](http://pivotal.github.com/jasmine/) for its unit tests. The tests are written in CoffeeScript and look like this:
+
+```javascript
+describe "A notice", ->
+
+  it "is initially hidden", ->
+    expect(notice.isVisible()).toBe false
+
+  it "becomes visible after prompt() is called", ->
+    notice.prompt "Device detected"
+    expect(notice.isVisible()).toBe true
+
+  it "can be manually closed with close()", ->
+    notice.prompt "Device detected"
+    notice.close()
+    expect(notice.isVisible()).toBe false
+```
+
+Tests can be found in the [/test](https://github.com/noahsug/circ/tree/master/test) directory.
+
+To run CIRC tests, run `make test` then navigate to _file:///path_to_circ/bin/test_runner.html_ in Chrome.
