@@ -16,19 +16,6 @@ onMessage = function(e) {
 };
 ```
 
-## Implementation
-
-### Loading
-Scripts are loaded for the first time from the local file system using chrome.fileSystem.
-Once a script is loaded it is saved to a persistent local storage and automatically loaded each time the program starts.
-
-### Sandboxing
-The script source code is passed to a sandboxed iframe, which calls eval().
-This prevents the script from accessing the IRC window object and chrome.* APIs. See full details here.
-
-### Running
-The script and IRC client communicate using window.postMessage(). The contents of the passed messages are described below.
-
 ## API
 
 ####Set the script's name####
@@ -82,3 +69,11 @@ There are four types of events
 * **server** - server related activity (e.g. we got kicked from a room)
 * **message** - anything that gets printed on the screen (e.g. the MOTD)
 * **ui** - anything that relates to the user interface (e.g. a notification was clicked on)
+
+## Implementation
+
+### Loading
+Scripts are loaded for the first time from the local file system using chrome.fileSystem. Once a script is loaded it is saved to a persistent local storage and automatically loaded each time the program starts.
+
+### Sandboxing
+The script source code is passed to a sandboxed iframe, which calls eval(). This prevents the script from accessing the IRC window object and chrome.* APIs. Because the script runs in an iframe, it communicates with the application asynchronously using window.postMessage(). This complicates the code slightly, but has no effect on performance.
