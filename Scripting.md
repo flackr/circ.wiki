@@ -88,8 +88,11 @@ event = {
 }
 ```
 
-A full list of message events can be found in the `_handlers` object of [irc_message_handler](blob/master/src/chat/irc_message_handler.coffee).  
+A full list of message events can be found in the `_handlers` object of [irc_message_handler](https://github.com/flackr/circ/blob/master/src/chat/irc_message_handler.coffee).
 
+A full list of server events can be found in the `_handlers` object of [server_response_handler](https://github.com/flackr/circ/blob/master/src/irc/server_response_handler.coffee).
+
+A full list of command events can be found in the `_init` function of [user_command_handler](https://github.com/flackr/circ/blob/master/src/chat/user_command_handler.coffee).
 
 ## Implementation
 
