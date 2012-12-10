@@ -32,6 +32,9 @@ send(opt_context, type, name, args...)
 ```javascript
 send('hook_server', 'joined')
 ```
+The first argument is the type of event (either `hook_server`, `hook_message` or `hook_command`).
+The second argument is the is the subtype of the event. 
+For example, if the type is `hook_command`, then the subtype might be `kick` or `msg`.
 
 ####Send a command as if the user typed it####
 ````javascript
