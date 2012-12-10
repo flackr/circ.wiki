@@ -72,6 +72,22 @@ There are four types of events
 * **server** - server related activity (e.g. we got kicked from a room)
 * **message** - anything that gets printed on the screen (e.g. the MOTD)
 
+For example, an event triggered by a private message being displayed might look like this:
+```javascript
+event = {
+  type: 'message',
+  name: 'privmsg',
+  context: {
+    server: 'irc.freenode.net',
+    channel: '#circ'
+  }
+  args: [
+    'noah', // from
+    'events are exciting!' //message
+  ]
+}
+```
+
 ## Implementation
 
 ### Loading
