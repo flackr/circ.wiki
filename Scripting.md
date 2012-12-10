@@ -61,7 +61,7 @@ onMessage = function (event) { // code here };
 
 Events have the following fields
 * **type** - the kind of event (either “command”, “server” or “message”)
-* **name** - the name of the event (e.g. “kick”, “joined”, “nickinuse”)
+* **name** - the name or subtype of the event (e.g. “kick”, “joined”, “nickinuse”)
 * **context** - where the event happened
   * **server** - (e.g. “irc.freenode.net”)
   * **channel** - (e.g. “#bash”)
@@ -71,7 +71,6 @@ There are four types of events
 * **command** - a command is entered (e.g. “/kick #sugarman”)
 * **server** - server related activity (e.g. we got kicked from a room)
 * **message** - anything that gets printed on the screen (e.g. the MOTD)
-* **ui** - anything that relates to the user interface (e.g. a notification was clicked on)
 
 ## Implementation
 
