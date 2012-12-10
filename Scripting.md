@@ -88,6 +88,9 @@ event = {
 }
 ```
 
+A full list of message events can be found in the `_handlers` object of [irc_message_handler](blob/master/src/chat/irc_message_handler.coffee).  
+
+
 ## Implementation
 
 ### Loading
