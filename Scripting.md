@@ -18,17 +18,17 @@ onMessage = function(e) {
 
 ## API
 
-####Set the script's name####
+**Set the script's name**
 ```javascript
 setName(name)
 ```
 
-####Send a command####
+**Send a command**
 ```javascript
 send(opt_context, type, name, args...)
 ```
 
-####Register to receive a notification on a certain event####
+**Register to receive a notification on a certain event**
 ```javascript
 send('hook_server', 'joined')
 ```
@@ -36,18 +36,18 @@ The first argument is the type of event (either `hook_server`, `hook_message` or
 The second argument is the is the subtype of the event. 
 For example, if the type is `hook_command`, then the subtype might be `kick` or `msg`.
 
-####Send a command as if the user typed it####
+**Send a command as if the user typed it**
 ````javascript
 send(context, 'command', 'say', 'hello world!')
 ```
 This is treated as if the user typed "/say hello world!"
 
-####Stop an event from being received by the client####
+**Stop an event from being received by the client**
 ```javascript
 propagate(receivedEvent, 'none')
 ```
 
-####Allow an Event to be received by the client####
+**Allow an Event to be received by the client**
 ```javascript
 propagate(receivedEvent, 'all')
 ```
