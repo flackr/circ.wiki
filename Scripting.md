@@ -58,6 +58,8 @@ An item can be saved to storage with `saveInStorage(item)` and loaded with `load
 
 After `loadFromStorage()` is called, an event with type "system" and name "loaded" will be fired. The first argument of the event is the loaded item, or undefined if there was nothing saved.
 
+Note: It's important to call `setName(<my_name>)` before using sync storage. The script's name is used to uniquely identify it in storage.
+
 ### Events
 To listen to events, define an onMessage function
 ```javascript
