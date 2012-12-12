@@ -67,17 +67,17 @@ onMessage = function (event) { // code here };
 ```
 
 Events have the following fields
-* **type** - the kind of event (either “command”, “server” or “message”)
-* **name** - the name or subtype of the event (e.g. “kick”, “joined”, “nickinuse”)
-* **context** - where the event happened
-  * **server** - (e.g. “irc.freenode.net”)
-  * **channel** - (e.g. “#bash”)
-* **args** - a variable length array of any arguments (e.g. the text to print on /say)
+* **type** is the kind of event (either “command”, “server” or “message”)
+* **name** is the name or subtype of the event (e.g. “kick”, “joined”, “nickinuse”)
+* **context** is where the event happened
+  * **server** (e.g. “irc.freenode.net”)
+  * **channel** (e.g. “#bash”)
+* **args** is a variable length array of any arguments (e.g. the text to print on /say)
 
 There are four types of events
-* **command** - a command is entered (e.g. “/kick #sugarman”)
-* **server** - server related activity (e.g. we connected to a server or got kicked from a room)
-* **message** - anything that gets printed on the screen (e.g. the MOTD)
+* **command** represents an entered command (e.g. “/kick #sugarman”)
+* **server** represents server related activity (e.g. we connected to a server or got kicked from a room)
+* **message** represents anything that gets printed on the screen (e.g. the MOTD or a notice message)
 
 For example, an event triggered by a private message being displayed might look like this:
 ```javascript
@@ -90,7 +90,7 @@ event = {
   }
   args: [
     'noah', // from
-    'events are exciting!' //message
+    'events are exciting!' // message
   ]
 }
 ```
