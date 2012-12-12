@@ -18,17 +18,22 @@ onMessage = function(e) {
 
 ## API
 
-**Set the script's name**
+**Set the script's name**  
 ```javascript
 setName(name)
 ```
 
-**Send a command**
+**Send an event**  
 ```javascript
 send(opt_context, type, name, args...)
 ```
+For example, the following snippit sends a command as if the user typed it:
+````javascript
+send(context, 'command', 'say', 'hello world!')
+```
+See the events section for details on what value `type` and `name` can have.
 
-**Register to receive a notification on a certain event**
+**Register to receive a notification on a certain event**  
 ```javascript
 send('hook_server', 'joined')
 ```
@@ -36,22 +41,22 @@ The first argument is the type of event (either `hook_server`, `hook_message` or
 The second argument is the is the subtype of the event. 
 For example, if the type is `hook_command`, then the subtype might be `kick` or `msg`.
 
-**Send a command as if the user typed it**
-````javascript
-send(context, 'command', 'say', 'hello world!')
-```
 This is treated as if the user typed "/say hello world!"
 
-**Stop an event from being received by the client**
+**Stop an event from being received by the client**  
 ```javascript
 propagate(receivedEvent, 'none')
 ```
 
-**Allow an Event to be received by the client**
+**Allow an Event to be received by the client**  
 ```javascript
 propagate(receivedEvent, 'all')
 ```
 Note: propagate should be called every time an event is received
+
+**Save or load a JavaScript Object or primitive to/from sync storage**  
+An item can be saved to storage with `saveInStorage(item)` and loaded with `loadFromStorage()`.
+After `loadFromStorage()` is called, an event with type `system` and name `loaded` will be fired. The first argument of the event is the loaded item, or undefined if there was nothing saved.
 
 ### Events
 To listen to events, define an onMessage function
