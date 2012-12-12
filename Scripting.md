@@ -69,7 +69,7 @@ Events have the following fields
 
 There are four types of events
 * **command** - a command is entered (e.g. “/kick #sugarman”)
-* **server** - server related activity (e.g. we got kicked from a room)
+* **server** - server related activity (e.g. we connected to a server or got kicked from a room)
 * **message** - anything that gets printed on the screen (e.g. the MOTD)
 
 For example, an event triggered by a private message being displayed might look like this:
@@ -90,7 +90,7 @@ event = {
 
 A full list of message events can be found in the `_handlers` object of [irc_message_handler](https://github.com/flackr/circ/blob/master/src/chat/irc_message_handler.coffee).
 
-A full list of server events can be found in the `_handlers` object of [server_response_handler](https://github.com/flackr/circ/blob/master/src/irc/server_response_handler.coffee).
+A full list of server events can be found in the `onServerEvent()` function of [chat](https://github.com/flackr/circ/blob/master/src/chat/chat.coffee).
 
 A full list of command events can be found in the `_init` function of [user_command_handler](https://github.com/flackr/circ/blob/master/src/chat/user_command_handler.coffee).
 
