@@ -27,7 +27,7 @@ setName(name)
 ```javascript
 send(opt_context, type, name, args...)
 ```
-For example, the following snippit sends a command as if the user typed it:
+For example, the following code sends a command that emulates the user typing "hello world!".  
 ````javascript
 send(context, 'command', 'say', 'hello world!')
 ```
@@ -41,8 +41,6 @@ The first argument is the type of event (either `hook_server`, `hook_message` or
 The second argument is the is the subtype of the event. 
 For example, if the type is `hook_command`, then the subtype might be `kick` or `msg`.
 
-This is treated as if the user typed "/say hello world!"
-
 **Stop an event from being received by the client**  
 ```javascript
 propagate(receivedEvent, 'none')
@@ -55,8 +53,10 @@ propagate(receivedEvent, 'all')
 Note: propagate should be called every time an event is received
 
 **Save or load a JavaScript Object or primitive to/from sync storage**  
-An item can be saved to storage with `saveInStorage(item)` and loaded with `loadFromStorage()`.
-After `loadFromStorage()` is called, an event with type `system` and name `loaded` will be fired. The first argument of the event is the loaded item, or undefined if there was nothing saved.
+
+An item can be saved to storage with `saveInStorage(item)` and loaded with `loadFromStorage()`.  
+
+After `loadFromStorage()` is called, an event with type "system" and name "loaded" will be fired. The first argument of the event is the loaded item, or undefined if there was nothing saved.
 
 ### Events
 To listen to events, define an onMessage function
