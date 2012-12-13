@@ -13,6 +13,6 @@ Should scripts save data to local storage or sync storage. If sync then...
 ### Implementation
 The solution that was decided upon is to save scripts to local storage, but allow scripts to save information to sync storage. When a script is uninstalled, it's sync storage is removed, even if another device with the same script installed may have been using it.
 
-This solution is simple, but also allows scripts to communicate across devices through sync storage.
+This solution was chosen because it is simple, but also allows scripts to communicate across devices through sync storage. We don't need to deal with sending scripts over a socket or keeping track of which script is installed on which device.
 
 Ideally scripts would be saved to sync storage, however this option was avoided because of the space limitation. See details here: http://developer.chrome.com/extensions/storage.html#property-sync.
