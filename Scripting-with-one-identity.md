@@ -16,6 +16,4 @@ The solution that was decided upon is to save scripts to local storage, but allo
 
 When an event happens on a client, the client sends the event to the server, the server passes it to the scripts, and then the server broadcasts the event that the scripts return.  This was chosen because it is important for scripts that use sync storage that only one instance of the script process the event. Running the events on the server means the user only has to install scripts on one device. The downside to this solution is that there is additional lag between sending input and seeing the result.
 
-This solution was chosen because it is simple, but also allows scripts to communicate across devices through sync storage. We don't need to deal with sending scripts over a socket or keeping track of which script is installed on which device.
-
-Ideally scripts would be saved to sync storage, however this option was avoided because of the space limitation. See details here: http://developer.chrome.com/extensions/storage.html#property-sync.
+This solution was chosen because it is simple, but also allows scripts to communicate across devices through sync storage. We don't need to deal with sending scripts over a socket or keeping track of which script is installed on which device. Ideally scripts would be saved to sync storage, however this option was avoided because of the space limitation. See details here: http://developer.chrome.com/extensions/storage.html#property-sync.
