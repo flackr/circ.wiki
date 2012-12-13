@@ -3,10 +3,10 @@ One identity is a feature of CIRC that allows multiple devices to use the same I
 ### Questions to consider
 * Should scripts run on only the server device? On all devices? On the device it was installed on?  
 * When a script is installed, should we install it on all devices? If yes, then...  
-* * Do we save scripts in sync storage? Or send over a socket connection?  
-* * If a client connects to a server and both have different scripts, do we try to install all scripts on both?  
+  * Do we save scripts in sync storage? Or send over a socket connection?  
+  * If a client connects to a server and both have different scripts, do we try to install all scripts on both?  
 Should scripts save data to local storage or sync storage. If sync then...  
-* * When do we remove the storage? What if another device is using it?  
+  * When do we remove the storage? What if another device is using it?  
 * Should scripts run on all devices simultaneously, only on the server device, or only on the currently active device?
 
 ### Chosen solution
