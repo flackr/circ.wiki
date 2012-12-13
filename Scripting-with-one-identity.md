@@ -8,7 +8,8 @@ When a script is installed, should we install it on all devices? If yes, then...
 
 Should scripts save data to local storage or sync storage. If sync then...  
 * When do we remove the storage? What if another device is using it?  
-* Should scripts run on all devices simultaneously, only on the server device, or only on the currently active device?
+
+Should scripts run on all devices simultaneously, only on the server device, or only on the currently active device?
 
 ### Chosen solution
 The solution that was decided upon is to save scripts to local storage, but allow scripts to save information to sync storage. When a script is uninstalled, it's sync storage is removed, even if another device with the same script installed may have been using it. Only the server device runs the script.
