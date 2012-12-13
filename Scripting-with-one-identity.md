@@ -1,6 +1,4 @@
-One identity is a feature of CIRC that allows multiple devices to use the same IRC connection. One device acts as a server and the other devices act as clients.
-
-When scripting was introduced to CIRC, several issues arose of how to integrate with one identity.
+One identity is a feature of CIRC that allows multiple devices to use the same IRC connection. One device acts as a server and the other devices act as clients. When scripting was introduced to CIRC, several issues arose of how to integrate with one identity.
 
 ### Questions to consider
 Should scripts run on only the server device? On all devices? On the device it was installed on?  
