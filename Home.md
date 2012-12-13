@@ -30,4 +30,4 @@ You can choose one of your devices to act as a server to which your other device
 
 To use the feature use the `/make-server` command on the device you wish to use as the server. That device will remain the server even after CIRC is closed. Use `/make-server` again on a different device to change servers. The devices connect to each other using TCP sockets, so port forwarding may be required.
 
-Details on integrating one identity with scripting can be found here: https://github.com/flackr/circ/wiki/Scripting-with-one-identity.
+Details on integrating one identity with scripting can be found in [this doc](Scripting-with-one-identity).
