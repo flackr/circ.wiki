@@ -1,3 +1,5 @@
+0.5.7 - adds /hotkeys, /image, /theme and script sync storage support 
+0.5.6 - fixed topic timestamps, improved keyboard shortcuts, automatic script loading, ignore message types, strip color codes
 0.5.5 - /query, /mode, /kill, /version, trim chat history, handled all IRC error messages  
 0.5.4 - fixed critical issue where the window would repeatedly gain focus  
 0.5.3 - auto-updating, grouped multiple notifications, autocomplete commands and fixed other small issues   
