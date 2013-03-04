@@ -1,3 +1,4 @@
+0.5.9 - Bug fixes, /clear command, merged to single store version, new icon and support for channel passwords
 0.5.8 - /server supports a password now. Removed prepackaged scripts due to auto_identify issue #116.
 0.5.7 - /hotkeys, /image, /theme and script sync storage support
 0.5.6 - fixed topic timestamps, added keyboard shortcuts, automatic script loading, ignore message types, strip color codes
