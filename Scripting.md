@@ -16,7 +16,7 @@ onMessage = function(e) {
 };
 ```
 
-Also check out the [auto_identify](https://github.com/flackr/circ/blob/master/src/script/prepackaged/auto_identify.js), which hides the user's NickServ password and automates identifying with NickServ.
+Also check out the [auto_identify](https://github.com/flackr/circ/blob/master/example_scripts/auto_identify.js), which hides the user's NickServ password and automates identifying with NickServ.
 
 ## API
 
