@@ -45,4 +45,4 @@ describe("A notice", function() {
 
 Tests can be found in the [/test](https://github.com/noahsug/circ/tree/master/test) directory.
 
-To run CIRC tests, navigate to _file:///path_to_circ/bin/test_runner.html_ in Chrome.
+To run CIRC tests, navigate to _file:///path_to_circ/test/test_runner.html_ in Chrome.
