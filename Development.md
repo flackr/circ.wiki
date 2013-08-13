@@ -3,7 +3,7 @@ CIRC is written in JavaScript.
 ### Building from source
 
 1. Clone or fork the git repo.
-2. Load the root directly as an unpacked Chrome extension (have to check the "developer mode" checkbox in chrome://extensions).
+2. Load the package directory as an unpacked Chrome extension (have to check the "developer mode" checkbox in chrome://extensions).
 
 
 ### Making changes
