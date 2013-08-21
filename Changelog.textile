@@ -1,3 +1,5 @@
+0.6.2 - Use Ctrl+# for channel switching, fixes alt-up/down on chromebook, supports mIRC colors and font style.
+0.6.1 - Fix removing mixed case private chats on part, use default sans-serif font family.
 0.6.0 - Fix private chat with username having capital letters, cleans up sockets on exit, uses system default font.
 0.5.9 - Bug fixes, /clear command, merged to single store version, new icon and support for channel passwords
 0.5.8 - /server supports a password now. Removed prepackaged scripts due to auto_identify issue #116.
