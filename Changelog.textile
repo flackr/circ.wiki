@@ -1,3 +1,4 @@
+0.6.2.1 - Hotfix to fix installing and running user scripts.
 0.6.2 - Use Ctrl+# for channel switching, fixes alt-up/down on chromebook, supports mIRC colors and font style.
 0.6.1 - Fix removing mixed case private chats on part, use default sans-serif font family.
 0.6.0 - Fix private chat with username having capital letters, cleans up sockets on exit, uses system default font.
