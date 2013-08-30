@@ -1,3 +1,4 @@
+0.6.3 - Timestamps on all messages, topic timestamps fixed, double click and middle click channel actions, /whois and /whowas support and many minor bug fixes.
 0.6.2.2 - Hotfix for write on socket failed, fixes losing message issue #153.
 0.6.2.1 - Hotfix to fix installing and running user scripts.
 0.6.2 - Use Ctrl+# for channel switching, fixes alt-up/down on chromebook, supports mIRC colors and font style.
