@@ -19,7 +19,7 @@
   * Load plugin / theme
 * Hotkeys
 * Various issue fixes
-  * See [[issues|https://github.com/noahsug/circ/issues?state=open]]
+  * See [[issues|https://github.com/flackr/circ/issues?state=open]]
 
 ### Scripting + themes [Nov 30]
 * Enhance API
