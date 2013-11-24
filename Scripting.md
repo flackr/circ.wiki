@@ -100,11 +100,11 @@ event = {
 }
 ```
 
-A full list of message events can be found in the `_handlers` object of [irc_message_handler](https://github.com/flackr/circ/blob/master/src/chat/irc_message_handler.coffee).
+A full list of message events can be found in the `_handlers` object of [irc_message_handler](https://github.com/flackr/circ/blob/master/package/bin/chat/irc_message_handler.js).
 
-A full list of server events can be found in the `onServerEvent()` function of [chat](https://github.com/flackr/circ/blob/master/src/chat/chat.coffee).
+A full list of server events can be found in the `onServerEvent()` function of [chat](https://github.com/flackr/circ/blob/master/package/bin/chat/chat.js).
 
-A full list of command events can be found in the `_init` function of [user_command_handler](https://github.com/flackr/circ/blob/master/src/chat/user_command_handler.coffee).
+A full list of command events can be found in the `_init` function of [user_command_handler](https://github.com/flackr/circ/blob/master/package/bin/chat/user_command_handler.js).
 
 ## Implementation
 
