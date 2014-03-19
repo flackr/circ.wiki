@@ -7,4 +7,10 @@
 **Ignore 'part' and 'join' messages.**  
 `/ignore part join`
 
+**Connect to a server using SSL**  
+`/server irc.freenode.net 6697+`
+
+**Can't find what you're looking for?**  
+`/help`
+
 Feel free to any additional useful information.
