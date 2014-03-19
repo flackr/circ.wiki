@@ -8,7 +8,7 @@
 `/ignore part join`
 
 **Connect to a server using SSL**  
-`/server irc.freenode.net 6697+`
+`/server irc.freenode.net +6697`
 
 **Can't find what you're looking for?**  
 `/help`
