@@ -5,8 +5,12 @@ CIRC is an IRC client in the form of a packaged Chrome app. That means it acts l
 * Use the same IRC connection simultaneously on multiple devices (similar to Google Hangouts)
 * Scripting support
 * Desktop notifications
+* SSL support
 
 **[Get it on the Chrome Web Store](https://chrome.google.com/webstore/detail/circ/bebigdkelppomhhjaaianniiifjbgocn).**
+
+###Need help?
+Check out the [[trips & tricks|Tips-&-tricks]] page.
 
 ###Issues
 
