@@ -13,4 +13,4 @@
 **Can't find what you're looking for?**  
 `/help`
 
-Feel free to any additional useful information.
+Feel free to add any additional useful information.
