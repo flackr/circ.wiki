@@ -10,7 +10,7 @@ CIRC is an IRC client in the form of a packaged Chrome app. That means it acts l
 **[Get it on the Chrome Web Store](https://chrome.google.com/webstore/detail/circ/bebigdkelppomhhjaaianniiifjbgocn).**
 
 ###Need help?
-Check out the [[trips & tricks|Tips-&-tricks]] page.
+Check out the [[tips & tricks|Tips-&-tricks]] page.
 
 ###Issues
 
