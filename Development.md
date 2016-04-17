@@ -14,11 +14,11 @@ If you're having trouble understanding the codebase, be sure to check out the [c
 
 ### Testing
 
-CIRC uses [jasmine](http://pivotal.github.com/jasmine/) for its unit tests. The tests are written in CoffeeScript and look like this:
+CIRC uses [jasmine](http://pivotal.github.com/jasmine/) for its unit tests. The tests are written in Javascript and look like this:
 
 ```javascript
 describe("A notice", function() {
-    var notice = void 0;
+    var notice;
     beforeEach(function() {
       mocks.dom.setUp();
       return notice = new chat.Notice();
@@ -43,6 +43,6 @@ describe("A notice", function() {
 }).call(this);
 ```
 
-Tests can be found in the [/test](https://github.com/noahsug/circ/tree/master/test) directory.
+Tests can be found in the [/test](https://github.com/flackr/circ/tree/master/test) directory.
 
 To run CIRC tests, navigate to _file:///path_to_circ/test/test_runner.html_ in Chrome.
