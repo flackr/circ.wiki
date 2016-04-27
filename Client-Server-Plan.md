@@ -7,6 +7,7 @@ CIRC is going to adopt a client server architecture. This will enable a number o
 * Improved support for multiple clients connecting to same server(s)
   * Mobile web client support.
   * Same code path used for remote client as local client.
+  * Push notifications!
 * Improved scripting and customization.
   * Client scripts will be able to define and customize everything about the client including the UI.
   * Server-side scripts? This would eliminate the current issue with multiple clients running same scripts (e.g. auto-responses).
