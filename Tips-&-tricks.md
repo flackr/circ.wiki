@@ -1,8 +1,8 @@
 **Remove a server from the list. Just type /quit in the server window.**  
 `/quit`
 
-**Ignore 'part' and 'join' messages.**  
-`/ignore part join`
+**Ignore 'part', 'join' and 'quit' messages.**  
+`/ignore part join quit`
 
 **Connect to a server using SSL**  
 `/server irc.freenode.net +6697`
