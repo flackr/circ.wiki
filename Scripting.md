@@ -33,7 +33,7 @@ setName(name)
 send(opt_context, type, name, args...)
 ```
 For example, the following code sends a command that emulates the user typing "hello world!".  
-````javascript
+```javascript
 send(context, 'command', 'say', 'hello world!')
 ```
 See the events section for details on what value `type` and `name` can have.
